@@ -1,13 +1,116 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="b2b-executive-ppt banner" width="100%" />
+</p>
+
+<p align="center">
+  <strong>简体中文</strong> · <a href="README_EN.md">English</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Agent_Skill-SKILL.md-0F172A?style=flat-square&logo=markdown&logoColor=white" alt="Agent Skill" />
+  <img src="https://img.shields.io/badge/Workflow-7_Step_Closed_Loop-D4AF37?style=flat-square" alt="7-Step Closed Loop" />
+  <img src="https://img.shields.io/badge/Output-Editable_PPTX_%2B_Locked_PDF-1E293B?style=flat-square" alt="Dual Output" />
+  <img src="https://img.shields.io/badge/License-MIT-2E7D32?style=flat-square" alt="MIT License" />
+</p>
+
+---
+
 # b2b-executive-ppt
 
-Private reusable Antigravity / AI Agent Skill for producing executive-grade B2B presentations across any company or industry (strictly desensitized).
+> **一套从真实 B2B 商务实战与返工复盘中沉淀出来的 AI Agent PPT 制作 Skill。**  
+> 它不是“换壳模板库”，而是一套强制 AI **先对齐人、再锁死数、三坐标定风格、3 页样板定调、双格式交付、交付后 Double Check** 的企业级工作流。
 
-## Highlights
-- **7-Step Closed Loop**: 5-dimension pre-build interview → raw data & conflict audit with tiered credible web search → structured outline + audience-adapted tone & text/visual ratio → 3-slide visual proof → human-sounding polish + self-QA → layered editable `.pptx` + locked `.pdf` dual delivery → mandatory post-delivery Double Check.
-- **Dual-Track Brand Coloring**: Company brand VI by default for internal briefings & capability decks; client industry palette when appropriate for rectification or strategic account alignment.
-- **5 Anti-Rework Guardrails**: Full uncropped product exteriors, one topic per slide, accurate un-narrowed headlines, strict background sanitization, and traceable source-backed facts.
+---
 
-## Installation
-Copy the `b2b-executive-ppt` folder (containing `SKILL.md`) into your global or workspace skills directory:
-- Antigravity global skills: `~/.gemini/config/skills/b2b-executive-ppt/`
-- Workspace skills: `<workspace>/.agents/skills/b2b-executive-ppt/`
+## 一、为什么市面上“一键生成 PPT”在真实 B2B 场景里经常翻车？
+
+真正经历过给大客户做推介、给一把手做整改汇报、给技术总讲工艺方案的人都知道，**毁掉一份商务 PPT 的从来不是不够花哨，而是这 5 个致命硬伤**：
+
+| 常见翻车现场 | 普通 AI PPT 工具的做法 | `b2b-executive-ppt` 的解法 |
+|---|---|---|
+| **对象和目的错位** | 不问背景直接套模板，把整改汇报做成“招商宣传册”，把老客扩品写成“公司简介”。 | **第 1 步强制 5 维访谈**：先定客户行业、听众层级（一把手 vs 技术）与核心目的。 |
+| **原始数据前后打架** | 忽略原始资料里的矛盾，甚至私自“猜一个数”填进去，上台被内行一眼拆穿。 | **第 2 步数据审查与冲突定位**：大白话指明“哪份文件哪一处 vs 另一处矛盾”，**人未拍板严禁开工**。 |
+| **满屏机器人腔 / 像 Word** | 堆满“全方位赋能、打造闭环生态”等空话，或塞满大段文字让人根本不想看。 | **第 3/5 步去 AI 味 + 受众分轨**：对一把手讲价值与兜底，对技术讲参数与实证；按场景严控图文比。 |
+| **审美抽盲盒 + 瞎裁产品图** | 一口气出完 20 页风格不搭；为撑满格子把实物图裁掉边角，把无关产品硬塞一页。 | **第 4 步三坐标定风格 + 3 页样板先行 + 5 条避坑铁律**：外观 100% 完整、一页一事、先看样板再全量。 |
+| **临场改不了 / 事后查出错数** | 要么发过去在手机上全乱码，要么导出大图临场一个字都改不了，交稿完事无人复核。 | **第 6/7 步双格式交付 + 强制 Double Check**：同步交付「可编辑 PPTX + 零错位 PDF」，再过一轮全本一致性终审。 |
+
+---
+
+## 二、核心设计思想：为什么这套 Skill 能稳定拿到更好的结果？
+
+本 Skill 的底层逻辑非常克制，概括成一句话就是：
+
+> **好 PPT 80% 靠前期的严谨对齐与克制减法，20% 才是视觉加分。**  
+> **好 PPT 的风格，不是靠套模板拍脑袋选出来的，而是由「行业 × 目的 × 场景」三个坐标交叉算出来的。**
+
+### 1. 7 步闭环架构（把所有大返工拦截在画图之前）
+
+```mermaid
+flowchart LR
+    S1["1. 开工 5 问定盘<br/>受众 · 关系 · 红线"] --> S2["2. 数据核查与搜索<br/>冲突定位 · 官方信源 · 人拍板"]
+    S2 --> S3["3. 讨论落盘<br/>大纲 · 语气/图文比 · 参数表"]
+    S3 --> S4["4. 风格三坐标 + 3 页样板<br/>行业×目的×场景 · 样板过审"]
+    S4 --> S5["5. 全本制作与初检<br/>去 AI 味 · 5 条铁律 · 缩略目检"]
+    S5 --> S6["6. 双格式标准交付<br/>可编辑 PPTX + 零错位 PDF"]
+    S6 --> S7["7. 强制 Double Check<br/>一致性审计 + 人工通读终审"]
+```
+
+### 2. 风格界定「三坐标矩阵」（同一个 Skill，千人千面不雷同）
+
+| 坐标维度 | 决定什么 | 典型分型与落地方式 |
+|---|---|---|
+| **坐标一：客户行业** | **定视觉气质**（像不像同行） | • **工业/汽车/精密制造**：瑞士网格、细刻度线、实物全貌 + 蓝图叠层 + 引线精标<br>• **科技/数字化/AI**：极简底 + 清晰系统架构/数据流向图<br>• **国央企/大型集团**：方正严整、高对比易读、扎实数据背书<br>• **消费/服务/品牌**：大图留白、柔和色调、强场景氛围 |
+| **坐标二：汇报目的** | **定情绪温度与配色双轨** | • **秀优势 / 促加单 / 新客准入** → **本公司品牌色 + 深浅节奏画册风**（拉高专业身段）<br>• **问题复盘 / 整改重拾信任** → **尊重客户行业色 + 冷静纪实工程风**（重证据与闭环）<br>• **对内经营汇报 / 方案拍板** → **公司标准色 + 极简数据决策风**（结论先行、风险清晰） |
+| **坐标三：演示场景** | **定图文密度与字号** | • **会议室投屏宣讲（有人讲）** → 少字大图、强视觉聚焦，细枝末节放演讲备注<br>• **微信/邮件发 PDF（无人讲）** → 短标题 + 结论卡 + 结构化要点，30 秒自洽看懂且绝不写成 Word |
+
+### 3. 五大核心优势与亮点
+
+1. **原始数据“冲突即停”机制**：兼容 Excel、旧 PPT、Word、聊天记录、截图等任意零散素材；一旦发现前后矛盾，精确指出两处原文位置，用大白话陪着理顺敲定，绝不让 AI 瞎猜替人做决定。
+2. **三级递进可信搜索**：素材不足时遵循「人给方向 → AI 提建议 → AI 主动搜」，严格只采信官网、行业协会、权威媒体、正规公示等官方背书信源，拒收营销号与野鸡百科。
+3. **5 条实战避坑铁律**：① 产品实物外观 100% 完整绝不裁边；② 一页一事、无关内容绝不硬凑；③ 标题克制准确不窄化；④ 彻底裁净他厂工单/铭牌/手机黑边穿帮；⑤ 任何数据必须可追溯。
+4. **双层架构设计（个人通用 × 企业专属）**：本开源库完全脱敏、跨行业通用；若需在企业内部推广，只需在团队工作区叠加一个轻量的“企业 VI 预设”（官方 Logo + 标准色 + 实拍图库），即可自动套用全套方法论。
+5. **真·可编辑 PPTX + 零错位 PDF + 交付后 Double Check**：图文分层保证临场 10 秒可改字，锁定 PDF 保证微信手机端零跑版，最后再走一轮 AI 数据一致性扫描 + 人工通读清单，彻底堵死事后发现低级错漏的风险。
+
+---
+
+## 三、30 秒安装与使用
+
+本 Skill 遵循标准 `SKILL.md` 规范，兼容 **Antigravity、Claude Code、Cursor、Codex** 等主流 AI Agent 工具，也支持网页版 AI 直接拖拽使用。
+
+### 方式 A｜安装为永久 Agent Skill（推荐）
+
+```bash
+# 1. 克隆到你的全局或工作区 skills 目录（以 Antigravity 为例）
+git clone https://github.com/amandabreeze1055-svg/b2b-executive-ppt.git ~/.gemini/config/skills/b2b-executive-ppt
+
+# 若使用工作区级技能目录：
+# git clone https://github.com/amandabreeze1055-svg/b2b-executive-ppt.git <your-workspace>/.agents/skills/b2b-executive-ppt
+```
+
+安装完成后，在新对话中直接对你的 Agent 说：
+
+> **“按 `b2b-executive-ppt` 流程，帮我做一份给【某行业客户 / 内部管理层】的【推介 / 整改 / 决策】PPT，先从第 1 步开始问我。”**
+
+### 方式 B｜免安装直接用（适合任意网页版 AI）
+直接将本仓库中的 [`SKILL.md`](SKILL.md) 上传或粘贴进对话框，并告诉 AI：
+> “请严格按照这份 `SKILL.md` 的 7 步流程和避坑铁律帮我做 PPT，现在从第 1 步开工访谈开始。”
+
+---
+
+## 四、仓库结构
+
+```text
+b2b-executive-ppt/
+├── SKILL.md           # 核心 Skill 指令文件（7 步闭环 + 三坐标风格矩阵 + 5 条避坑铁律）
+├── README.md          # 中文说明文档
+├── README_EN.md       # English Documentation
+├── assets/
+│   └── banner.svg     # 项目架构视觉横幅
+└── LICENSE            # MIT 开源协议
+```
+
+---
+
+## 五、开源协议
+
+本项目基于 [MIT License](LICENSE) 开源。欢迎 Star、Fork，也欢迎结合你自己的行业与企业品牌规范进行二次定制。
