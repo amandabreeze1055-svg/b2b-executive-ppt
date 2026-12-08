@@ -63,6 +63,21 @@ flowchart LR
 | **2. Presentation Goal** | **Emotional Temperature & Dual-Track Color** | • **Capability Pitch / Account Expansion / Onboarding** → *Your Brand Palette + Dark-Light Editorial Rhythm* (builds brand recall & authority)<br>• **Crisis Rectification / Trust Rebuilding** → *Client Industry Palette + Calm Documentary Engineering Style* (timelines, before/after tables, verified evidence)<br>• **Internal Briefing / Executive Decision** → *Company Standard Palette + Clean Data-Decision Style* (conclusion-first, traffic-light risks) |
 | **3. Delivery Scenario** | **Information Density & Typography** | • **Live Screen Presentation** → High visual impact, large type, fewer words on screen, talking points in Speaker Notes<br>• **Async PDF Reading (WeChat / Email)** → Self-contained headlines, takeaway cards, structured bullets readable in 30 seconds without becoming a Word doc |
 
+### Per-Slide Visualization Decision Engine (Clarity × Visual Elevation)
+
+Visualization is not just bar or pie charts—even a serious, text-heavy slide needs disciplined visual structure so executives grasp the logic in 3 seconds. During Step 3 outlining, the Agent automatically maps each slide's narrative intent to the cleanest, highest-grade visual form:
+
+| Slide Narrative Intent | High-Craft Visual Pattern Assigned by Agent | What Is Strictly Avoided |
+|---|---|---|
+| **Comparison / Upgrade / Cost-Down** | Dual-column contrast cards + hero metric badge + horizontal comparison bars | Two walls of plain text forcing readers to spot differences |
+| **Process / Causality / System Flow** | Minimalist hairline flowchart / swimlane / closed loop (capped at 3–5 steps) | Rainbow 3D arrows or 8-node spaghetti diagrams |
+| **Structure / Engineering / Product Edge** | Full uncropped photo + CAD/blueprint overlay + leader callouts + micro spec cards | Standalone photo next to unlinked bullet points |
+| **Specs / Load Range / Precision Feel** | Minimalist bar spectrum / precision ruler comparison / tiered progression cards | Cramming 15 SKU rows into a dense Excel table |
+| **Timeline / Rectification / Roadmap** | Horizontal timeline / 3-phase rollout roadmap / Issue–Root-Cause–Evidence matrix | Flat 1-2-3-4 plain text lists |
+| **Serious Text-Only Arguments** | **"Invisible Visualization"**: Swiss grid card hierarchy + top takeaway bar + hairline accents | Unstructured black-on-white Word-document paragraphs |
+
+> **5 Visual Restraint Rules**: One hero visual per slide · Quantified charts only from verified numbers (never invent fake curves) · Subtract decoration for serious briefings, elevate craft for showcases · Zero decorative filler graphics · Unified stroke weight & palette deck-wide.
+
 ### 5 Standout Highlights
 
 1. **Stop-on-Conflict Data Auditing**: Handles messy inputs (Excel, old PPTs, Word docs, chat snippets, screenshots). Whenever two numbers contradict, the Agent stops, cites both exact sources in plain language, and helps the user resolve ground truth before a single slide is drawn.
